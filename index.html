@@ -215,7 +215,10 @@
       .idx-meta .cat { margin-left: 0; }
       .idx-time { font-size: 12px; color: var(--ink-3); }
       @media (max-width: 560px) {
+        .idx-row { flex-wrap: wrap; align-items: flex-start; }
+        .idx-main { flex: 1 1 calc(100% - 42px); }
         .idx-sum { white-space: normal; }
+        .idx-meta { flex: 1 1 100%; flex-wrap: wrap; margin-left: 42px; }
         .idx-meta .media-badge { display: none; }
       }
 
@@ -457,10 +460,10 @@
         <h1>Threads Collection</h1>
         <p class="lede">Các bài đã like &amp; bookmark thuộc mảng <b>UI/UX</b> và <b>AI</b>, gom về một chỗ để coi lại có gì hay, học và áp dụng được gì. Bấm vào một bài để mở thẻ chi tiết: nội dung bài, mục Link tới repo hoặc trang tài nguyên mà bài chia sẻ (với bài dạng chia sẻ link), ảnh lấy về (với bài dạng ảnh), ghi chú nội dung video (với bài dạng video) và phần hay nhất, học được gì, áp dụng thế nào — đọc là hiểu ngay, không cần mở bài gốc. Trong thẻ có nút Bài trước / Bài tiếp (hoặc phím ← →), bấm Lưu trữ là tự chuyển sang bài kế tiếp.</p>
         <div class="stats">
-          <div class="stat"><span class="n" id="stat-total">381</span><span class="l">bài đã lưu</span></div>
-          <div class="stat"><span class="n">221</span><span class="l">UI/UX</span></div>
-          <div class="stat"><span class="n">160</span><span class="l">AI</span></div>
-          <div class="stat"><span class="n">16/12/2026</span><span class="l">ngày lưu gần nhất</span></div>
+          <div class="stat"><span class="n" id="stat-total">386</span><span class="l">bài đã lưu</span></div>
+          <div class="stat"><span class="n">225</span><span class="l">UI/UX</span></div>
+          <div class="stat"><span class="n">161</span><span class="l">AI</span></div>
+          <div class="stat"><span class="n">17/12/2026</span><span class="l">ngày lưu gần nhất</span></div>
         </div>
         <div class="feedback-bar">
           <span class="feedback-title">Phản hồi của anh</span>
@@ -476,9 +479,9 @@
       <div class="controls">
         <div class="controls-row">
           <div class="tabs" role="group" aria-label="Lọc theo chuyên mục">
-            <button class="tab" data-filter="all" aria-pressed="true">Tất cả <span class="cnt">381</span></button>
-            <button class="tab" data-filter="uiux" aria-pressed="false">UI/UX <span class="cnt">221</span></button>
-            <button class="tab" data-filter="ai" aria-pressed="false">AI <span class="cnt">160</span></button>
+            <button class="tab" data-filter="all" aria-pressed="true">Tất cả <span class="cnt">386</span></button>
+            <button class="tab" data-filter="uiux" aria-pressed="false">UI/UX <span class="cnt">225</span></button>
+            <button class="tab" data-filter="ai" aria-pressed="false">AI <span class="cnt">161</span></button>
             <button class="tab" data-filter="archived" aria-pressed="false">Lưu trữ <span class="cnt" id="archived-count">0</span></button>
           </div>
           <input class="search" id="search" type="search" placeholder="Tìm theo tác giả hoặc nội dung…" aria-label="Tìm kiếm trong collection" />
@@ -491,11 +494,45 @@
         <section class="block" id="today-block">
           <div class="block-head">
             <h2>Hôm nay</h2>
-            <span class="sub">Thứ Tư · 16/12/2026 — ngày lưu gần nhất</span>
+            <span class="sub">Thứ Năm · 17/12/2026 — ngày lưu gần nhất</span>
             <span class="rule"></span>
             <span class="bcount" data-bcount></span>
           </div>
           <div class="grid" id="today-grid">
+            <article class="card" data-cat="uiux" data-pid="DhBGeALDZ2o" data-date="Thứ Năm · 17/12/2026" data-href="https://www.threads.com/@craftwork.design/post/DhBGeALDZ2o" tabindex="0" role="button" aria-haspopup="dialog">
+              <div class="card-top"><span class="avatar">C</span><span class="author">@craftwork.design</span><span class="cat uiux">UI/UX</span></div>
+              <p>9 React UI kit cho AI chat và giao diện agent trong carousel 13 slide: AI Elements, Craftwork AI UI, assistant-ui, HextaUI, prompt-kit, CopilotKit, NLUX, OpenUI và Chat SDK.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">AI chat</span><span class="tag">UI kit</span><span class="tag">Agent</span></div>
+              <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
+            </article>
+            <article class="card" data-cat="uiux" data-pid="DhBktfSkYei" data-date="Thứ Năm · 17/12/2026" data-href="https://www.threads.com/@flandra_uiux/post/DhBktfSkYei" tabindex="0" role="button" aria-haspopup="dialog">
+              <div class="card-top"><span class="avatar">F</span><span class="author">@flandra_uiux</span><span class="cat uiux">UI/UX</span></div>
+              <p>5 link “steal” khi thiết kế với AI từ supply.madebyoversight.com: thư viện AI design, interactive sections, website templates, React components và Claude video skills.</p>
+              <div class="tags"><span class="tag">AI design</span><span class="tag">Template</span><span class="tag">React component</span><span class="tag">Claude</span></div>
+              <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
+            </article>
+            <article class="card" data-cat="uiux" data-pid="DhA-AuKE8cz" data-date="Thứ Năm · 17/12/2026" data-href="https://www.threads.com/@toooldeck/post/DhA-AuKE8cz" tabindex="0" role="button" aria-haspopup="dialog">
+              <div class="card-top"><span class="avatar">T</span><span class="author">@toooldeck</span><span class="cat uiux">UI/UX</span></div>
+              <p>5 trang cảm hứng UI/visual design cho dự án website/product tiếp theo: siteinspire.com, webinspoo.com, minimal.gallery, land-book.com và godly.design.</p>
+              <div class="tags"><span class="tag">UI inspiration</span><span class="tag">Landing page</span><span class="tag">SaaS</span><span class="tag">Minimal</span></div>
+              <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
+            </article>
+            <article class="card" data-cat="uiux" data-pid="DhA_AypBkeE" data-date="Thứ Năm · 17/12/2026" data-href="https://www.threads.com/@eliakuratli/post/DhA_AypBkeE" tabindex="0" role="button" aria-haspopup="dialog">
+              <div class="card-top"><span class="avatar">E</span><span class="author">@eliakuratli</span><span class="cat uiux">UI/UX</span></div>
+              <p>“Sign in should look this good”: màn hình đăng nhập Halden hai cột với tấm kính gradient xanh-tím, testimonial và form tối giản có Google/GitHub.</p>
+              <div class="tags"><span class="tag">Sign in</span><span class="tag">Auth</span><span class="tag">Glass</span><span class="tag">UI reference</span></div>
+              <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
+            </article>
+            <article class="card" data-cat="ai" data-pid="DhAy1MtjMNx" data-date="Thứ Năm · 17/12/2026" data-href="https://www.threads.com/@mengto/post/DhAy1MtjMNx" tabindex="0" role="button" aria-haspopup="dialog">
+              <div class="card-top"><span class="avatar">M</span><span class="author">@mengto</span><span class="cat ai">AI</span></div>
+              <p>Tutorial 40 phút làm website 3D cá nhân bằng three.js và Astra 6.3, kèm site mẫu, repo 3D skills, Monid và video đầy đủ.</p>
+              <div class="tags"><span class="tag">three.js</span><span class="tag">Astra 6.3</span><span class="tag">3D website</span><span class="tag">Skills</span></div>
+              <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
+            </article>
+          </div>
+        </section>
+
+        <div id="archive-source" hidden>
             <article class="card" data-cat="uiux" data-pid="Dg-1e9xDKyP" data-date="Thứ Tư · 16/12/2026" data-href="https://www.threads.com/@eliakuratli/post/Dg-1e9xDKyP" tabindex="0" role="button" aria-haspopup="dialog"><div class="card-top"><span class="avatar">E</span><span class="author">@eliakuratli</span><span class="cat uiux">UI/UX</span></div><p>Lively Kit Complete, một giá cho tất cả: 5.300 icon, 400 illustration, 100 glass object, 15 background và MCP server, gồm mọi bản cập nhật sau; giá ra mắt 79 USD cho 50 người đầu, sau đó 129 USD.</p><div class="tags"><span class="tag">Icon</span><span class="tag">Illustration</span><span class="tag">Glass object</span><span class="tag">MCP</span></div><div class="card-foot"><span class="mono">Lưu 21:00</span><span class="open-link">Xem chi tiết</span></div></article>
             <article class="card" data-cat="uiux" data-pid="DhAYAhVALUq" data-date="Thứ Tư · 16/12/2026" data-href="https://www.threads.com/@sajibrahmanx/post/DhAYAhVALUq" tabindex="0" role="button" aria-haspopup="dialog"><div class="card-top"><span class="avatar">S</span><span class="author">@sajibrahmanx</span><span class="cat uiux">UI/UX</span></div><p>Danh sách tài nguyên cho designer: jiro.build, header.design, cta.gallery, neaticons.com, shotreel.app.</p><div class="tags"><span class="tag">Design resources</span><span class="tag">Header</span><span class="tag">CTA</span><span class="tag">Icon</span></div><div class="card-foot"><span class="mono">Lưu 21:00</span><span class="open-link">Xem chi tiết</span></div></article>
             <article class="card" data-cat="ai" data-pid="DhAvL7qCc3O" data-date="Thứ Tư · 16/12/2026" data-href="https://www.threads.com/@viktoroddy/post/DhAvL7qCc3O" tabindex="0" role="button" aria-haspopup="dialog"><div class="card-top"><span class="avatar">V</span><span class="author">@viktoroddy</span><span class="cat ai">AI</span></div><p>Skill tại motionsites.ai cho model 6.3 Astra dựng site trông như quảng cáo luxury, không cần Figma, After Effects hay hand-coded animation; tác giả gọi 6.3 Astra là model đầu tiên đáng thuê làm designer.</p><div class="tags"><span class="tag">AI design</span><span class="tag">MotionSites</span><span class="tag">Landing page</span><span class="tag">Motion</span></div><div class="card-foot"><span class="mono">Lưu 21:00</span><span class="open-link">Xem chi tiết</span></div></article>
@@ -592,10 +629,6 @@
               <div class="tags"><span class="tag">Claude</span><span class="tag">Design skill</span><span class="tag">Apple</span><span class="tag">Reference</span></div>
               <div class="card-foot"><span class="mono">Lưu 08:00</span><span class="open-link">Xem chi tiết</span></div>
             </article>
-          </div>
-        </section>
-
-        <div id="archive-source" hidden>
             <article class="card" data-cat="uiux" data-pid="Dg99w6vFS7Y" data-date="Thứ Ba · 15/12/2026" data-href="https://www.threads.com/@porasshrivas/post/Dg99w6vFS7Y" tabindex="0" role="button" aria-haspopup="dialog">
               <div class="card-top"><span class="avatar">P</span><span class="author">@porasshrivas</span><span class="cat uiux">UI/UX</span></div>
               <p>AI coding đã rất giỏi nhưng AI design vẫn cần giám sát: cho agent nguồn định hướng (Outclass, Studio by Outclass, ThinkUI, UI Skills, Anthropic Frontend Design, Impeccable) thay vì nhận bản sao Lovable generic.</p>
@@ -2934,14 +2967,19 @@
       </aside>
 
       <footer>
-        <span>Collection của @nordlys99 · gom từ các lượt lướt Threads ngày 05–16/12/2026</span>
-        <span class="mono">381 bài · 2 chuyên mục · 2 mục: Hôm nay &amp; Tất cả</span>
+        <span>Collection của @nordlys99 · gom từ các lượt lướt Threads ngày 05–17/12/2026</span>
+        <span class="mono">386 bài · 2 chuyên mục · 2 mục: Hôm nay &amp; Tất cả</span>
       </footer>
     </div>
 
     <script>
       (function () {
         var NOTES = {
+          "DhBGeALDZ2o": { n: "Carousel 13 slide giới thiệu 9 React UI kit cho AI chat và giao diện agent. Năm kit có link trong caption: AI Elements (elements.ai-sdk.dev, component React chính thức cho Vercel AI SDK), Craftwork AI UI (craftwork.design/components, animated React component cho AI chat/agent), assistant-ui (assistant-ui.com, React primitives cho AI chat production), HextaUI (hextaui.com, React component cho AI interface), prompt-kit (prompt-kit.com, building blocks cho AI app). Bốn kit còn lại chỉ có link trên slide: CopilotKit (copilotkit.ai, full-stack agent framework), NLUX (docs.nlkit.com/nlux, React component cho LLM interface), OpenUI (openui.com, open-source UI kit cho AI app), Chat SDK (chat-sdk.dev, SDK làm chat interface). Slide 11 tổng hợp cả 9 kit kèm domain, slide 12 quảng cáo giảm 45% dịp Advent tại craftwork.design/advent, slide 13 trích dẫn John Maeda về simplicity. Không có bình luận.", h: "Đây là danh sách component sẵn cho giao diện chat/agent, đúng mảng sản phẩm AI.", a: "Khi làm màn hình chat cho Emotico hoặc sản phẩm AI, thử AI Elements/assistant-ui/prompt-kit trước khi tự dựng message list, composer, streaming state; CopilotKit đáng xem khi cần agent thao tác trong app chứ không chỉ chat." },
+          "DhBktfSkYei": { n: "Bài tổng hợp 5 link “steal” khi thiết kế với AI, tất cả thuộc supply.madebyoversight.com: trang chính là thư viện AI design, /sections là interactive sections, /templates là website templates, /components là React components, /videos là Claude video skills. Ghi chú video: video dạng lưới montage 2x3 các clip ngắn chạy đồng thời (nội thất/cây, wireframe “Cloud Room”, thẻ nổi, sách “Salt”, đĩa than “Red Room”, phố cyberpunk/xe hơi), khoe chất lượng visual/motion của thư viện.", h: "Một nguồn duy nhất gom đủ 5 lớp tài nguyên chống generic: library, section, template, component và video skill cho Claude.", a: "Khi brief cho AI dựng landing, lấy section/template từ đây làm reference thay vì mô tả bằng tính từ." },
+          "DhA-AuKE8cz": { n: "Carousel 7 slide liệt kê các trang cảm hứng UI/visual design nên lưu cho dự án website/product tiếp theo: siteinspire.com (curated web design showcase), webinspoo.com (ví dụ SaaS và landing page), minimal.gallery (cảm hứng website sạch, tối giản), land-book.com (gallery landing page chọn lọc), godly.design (cảm hứng web/visual design chất lượng cao). Slide cuối là CTA comment “DESIGN” để nhận DM danh sách, không có link. Thứ tự slide khác thứ tự caption. Không có bình luận.", h: "Bộ 5 gallery bổ sung cho Mobbin/Awwwards đã quen, mạnh ở landing/SaaS và phong cách minimal.", a: "Dùng webinspoo + land-book khi cần reference landing nhanh, godly khi cần nâng chuẩn visual." },
+          "DhA_AypBkeE": { n: "Caption ngắn “Sign in should look this good” kèm link uiarc.dev. Ghi chú video: video quay màn hình sign-in của sản phẩm “Halden”: bên trái các tấm kính gradient xanh-tím xếp lớp kèm testimonial của Sofia Ramirez, Head of Design tại Northwind; bên phải form “Sign in to Halden” với nút Google/GitHub, ô email/password và nút Sign in đen, nhập xong chuyển sang màn hình xác nhận đã đăng nhập; chuyển động chủ yếu ở các tấm kính và hiệu ứng giao diện, không có thoại.", h: "Mẫu auth screen hai cột đáng học: cột trái không để trống mà dùng glass/gradient + testimonial tạo niềm tin, cột phải form tối giản, social login đặt trên email/password.", a: "Áp dụng trực tiếp cho màn hình đăng nhập Emotico/Williens." },
+          "DhAy1MtjMNx": { n: "Tutorial 40 phút làm website 3D cá nhân bằng three.js và Astra 6.3, kèm skills/resources. Ghi chú video: video giới thiệu website 3D cá nhân, cảnh phòng 3D phong cách Nhật (giường, bàn làm việc, bonsai, đèn neon đỏ, cửa sổ mưa), chuyển cảnh sang kệ máy tính retro/Nintendo cạnh cửa sổ tàu.", h: "Quy trình thật từ một designer làm site 3D bằng AI, có repo Skills mở để lấy skill 3D về dùng ngay.", a: "Đáng xem khi làm portfolio/landing 3D, học cách chia việc cho model và dùng skill thay vì prompt một lần." },
           "Dg-1e9xDKyP": { n: "Bài carousel 6 video ngắn giới thiệu Lively Kit Complete: một giá cho 5.300 icon (5 phong cách, có âm thanh), 400 animated illustration, 100 glass object, 15 background và MCP server cài vào coding agent, gồm mọi bản cập nhật sau; 79 USD cho 50 người đầu, sau đó 129 USD. Ghi chú carousel: lần lượt các slide one price every update, lưới icon, minh họa động, kim cương thủy tinh, màn hình Claude Code cài skill livelykit, slide giá. Link: livelykit.com.", h: "Gom icon, illustration, glass object, background và MCP vào một gói, agent lấy asset trực tiếp thay vì tự vẽ lại.", a: "Khi cần asset đồng bộ cho landing/app, cân nhắc gói này thay vì mua lẻ từng bộ; dùng MCP để agent gọi đúng asset trong lúc dựng UI." },
           "DhAYAhVALUq": { n: "Bài text thuần liệt kê 5 tài nguyên cho designer: jiro.build, header.design, cta.gallery, neaticons.com, shotreel.app, kết bằng câu hỏi còn thiếu gì không. Link: jiro.build, header.design, cta.gallery, neaticons.com, shotreel.app.", h: "Nhấn đúng header và CTA, hai phần dễ bị AI làm generic nhất, kèm icon và shotreel cho trình bày sản phẩm.", a: "Trước khi dựng landing, lấy reference header từ header.design, CTA từ cta.gallery, icon từ neaticons.com đưa cho agent." },
           "DhAvL7qCc3O": { n: "Bài video giới thiệu skill tại motionsites.ai: đưa skill cho model 6.3 Astra thì dựng được site trông như quảng cáo luxury, không Figma, không After Effects, không hand-coded animation. Ghi chú video: montage lưới 8 website mẫu gồm HAUNTED HALL, Streamlined Insurance Operations với cây 3D, bản đồ Drop your pin, gallery đường hầm, loop, HELLO I'M KIN đầu wireframe, Explore New Ideas, SynapticForge hai bàn tay robot và người. Link: motionsites.ai.", h: "Skill đóng gói gu motion/landing luxury thành prompt dùng lại được, thay vì mô tả hiệu ứng bằng lời mỗi lần.", a: "Thử skill này cho một landing cần cảm giác luxury/cinematic, so kết quả với prompt thường trước khi chốt workflow." },
@@ -4780,6 +4818,40 @@
         /* External links each post shares — the point of link-sharing posts.
            URLs are the repos/domains named in the post notes above. */
         var LINKS = {
+          "DhBGeALDZ2o": [
+            { t: "AI Elements · elements.ai-sdk.dev" },
+            { t: "Craftwork AI UI · craftwork.design/components" },
+            { t: "assistant-ui · assistant-ui.com" },
+            { t: "HextaUI · hextaui.com" },
+            { t: "prompt-kit · prompt-kit.com" },
+            { t: "CopilotKit · copilotkit.ai" },
+            { t: "NLUX · docs.nlkit.com/nlux" },
+            { t: "OpenUI · openui.com" },
+            { t: "Chat SDK · chat-sdk.dev" }
+          ],
+          "DhBktfSkYei": [
+            { t: "Thư viện AI design · supply.madebyoversight.com", u: "https://supply.madebyoversight.com" },
+            { t: "Interactive sections · supply.madebyoversight.com/sections", u: "https://supply.madebyoversight.com/sections" },
+            { t: "Website templates · supply.madebyoversight.com/templates", u: "https://supply.madebyoversight.com/templates" },
+            { t: "React components · supply.madebyoversight.com/components", u: "https://supply.madebyoversight.com/components" },
+            { t: "Claude video skills · supply.madebyoversight.com/videos", u: "https://supply.madebyoversight.com/videos" }
+          ],
+          "DhA-AuKE8cz": [
+            { t: "siteinspire.com · curated web design showcase" },
+            { t: "webinspoo.com · ví dụ SaaS và landing page" },
+            { t: "minimal.gallery · cảm hứng website sạch, tối giản" },
+            { t: "land-book.com · gallery landing page chọn lọc" },
+            { t: "godly.design · cảm hứng web/visual design chất lượng cao" }
+          ],
+          "DhA_AypBkeE": [
+            { t: "uiarc.dev", u: "https://uiarc.dev" }
+          ],
+          "DhAy1MtjMNx": [
+            { t: "Site · mengto.com", u: "https://mengto.com" },
+            { t: "3D skills · github.com/MengTo/Skills", u: "https://github.com/MengTo/Skills" },
+            { t: "Monid · link kèm mã giới thiệu của tác giả", u: "https://monid.ai?fpr=meng-b4a832" },
+            { t: "Full video · youtu.be/WUA8Kp6Wcuc", u: "https://youtu.be/WUA8Kp6Wcuc" }
+          ],
           "Dg-1e9xDKyP": [
             { t: "livelykit.com" }
           ],
